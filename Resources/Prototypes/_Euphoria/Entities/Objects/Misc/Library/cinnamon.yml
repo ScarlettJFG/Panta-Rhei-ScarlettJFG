@@ -1,0 +1,55 @@
+- type: entity
+  parent: BookBase
+  id: SalvagersConfession
+  name: "The Salvager's Confession"
+  description: A Romance novel between two Salvagers.
+  components:
+  - type: Sprite
+    layers:
+    - state: paper
+    - state: cover_base
+      color: "#a5492a"
+  - type: Paper
+    content: book-cinnamon-salvagers-confession
+
+- type: entity
+  parent: BookBase
+  id: SalvagersTragedy
+  name: "The Salvager's Tragedy"
+  description: A Tragic novel between a Mysta and a Salvager.
+  components:
+  - type: Sprite
+    layers:
+    - state: paper
+    - state: cover_base
+      color: "#a5492a"
+    - type: Paper
+      content: book-cinnamon-salvagers-tragedy
+
+- type: entity
+  parent: BookBase
+  id: DetectivesDebut
+  name: "The Detective's Debut"
+  description: A Romance novel between an assistant, a detective, and an HR specialist.
+  components:
+  - type: Sprite
+    layers:
+    - state: paper
+    - state: cover_base
+      color: "#a5492a"
+    - type: Paper
+      content: book-cinnamon-detectives-debut
+
+- type: entity
+  parent: BookBase
+  id: DetectivesDebut
+  name: "The Cat's Cradle"
+  description: A Romance novel between an assistant, a detective, and an HR specialist.
+  components:
+  - type: Sprite
+    layers:
+    - state: paper
+    - state: cover_base
+      color: "#a5492a"
+    - type: Paper
+      content: book-cinnamon-cats-cradle
