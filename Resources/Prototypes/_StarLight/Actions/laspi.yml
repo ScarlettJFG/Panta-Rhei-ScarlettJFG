@@ -1,0 +1,11 @@
+- type: entity
+  id: ActionInnateHairChange
+  name: Change Hairstyle
+  description: Change your hairstyle.
+  components:
+    - type: Action
+      itemIconStyle: BigAction
+      icon: { sprite: _Blimpuf/Geras/abilities.rsi, state: HairAbilityIcon }
+      useDelay: 0.5
+    - type: InstantAction
+      event: !type:InnateHairChangeActionEvent

@@ -25,6 +25,8 @@ public sealed class MagicMirrorBoundUserInterface : BoundUserInterface
 
         _window.MarkingsPicker.SetModel(_markingsModel);
 
+        _markingsModel.AllowForcedColoring = true;
+
         _markingsModel.MarkingsChanged += (_, _) =>
         {
             SendMessage(new MagicMirrorSelectMessage(_markingsModel.Markings));

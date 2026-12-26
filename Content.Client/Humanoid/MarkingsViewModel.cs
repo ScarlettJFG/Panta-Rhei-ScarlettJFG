@@ -152,6 +152,11 @@ public sealed class MarkingsViewModel
     public event Action? MarkingsReset;
 
     /// <summary>
+    /// Allows or Disallows forced coloring on markings.
+    /// </summary>
+    public bool AllowForcedColoring { get; set; } = false;
+
+    /// <summary>
     /// Raised whenever a specific layer's markings have changed
     /// </summary>
     public event Action<ProtoId<OrganCategoryPrototype>, HumanoidVisualLayers>? MarkingsChanged;
@@ -214,7 +219,7 @@ public sealed class MarkingsViewModel
         if (!_prototype.TryIndex(markingId, out var markingProto))
             return false;
 
-        if (markingProto.ForcedColoring)
+        if (markingProto.ForcedColoring && !AllowForcedColoring)
             return false;
 
         if (!_organData.TryGetValue(organ, out var organData))
@@ -226,7 +231,7 @@ public sealed class MarkingsViewModel
         if (!groupProto.Appearances.TryGetValue(layer, out var appearance))
             return true;
 
-        return !appearance.MatchSkin;
+        return !appearance.MatchSkin || AllowForcedColoring;
     }
 
     /// <summary>

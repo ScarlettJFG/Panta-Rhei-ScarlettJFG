@@ -110,6 +110,8 @@
         type: HumanoidMarkingModifierBoundUserInterface
       enum.StrippingUiKey.Key:
         type: StrippableBoundUserInterface
+      enum.MagicMirrorUiKey.Key:
+        type: MagicMirrorBoundUserInterface
   - type: UseDelay
     delay: 0.5
   - type: Speech
@@ -210,6 +212,13 @@
     - INNERCLOTHING
     allowedTags:
     - ShirtlessClothing
+  - type: InnateHairChange
+  - type: MagicMirror
+    organs:
+    - Head
+    layers:
+    - Hair
+    - FacialHair
   # End Euphoria additions
 
 - type: entity

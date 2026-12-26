@@ -177,6 +177,12 @@ public sealed class MagicMirrorSystem : EntitySystem
     {
         UpdateInterface(ent, args.User);
     }
+    
+    public void OpenMagicMirror(Entity<MagicMirrorComponent> mirror, EntityUid target)
+    {
+        UpdateInterface(mirror, target);
+        _userInterface.TryOpenUi(mirror.Owner, MagicMirrorUiKey.Key, target);
+    }
 
     private void UpdateInterface(Entity<MagicMirrorComponent> ent, EntityUid target)
     {
